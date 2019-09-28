@@ -1,21 +1,21 @@
-Разработка
-Visual Studio (разработка)
+# Разработка
+## Visual Studio (разработка)
 Установка:
-wget https://packagecloud.io/headmelted/codebuilds/gpgkey -O - | sudo apt-key add -
+`wget https://packagecloud.io/headmelted/codebuilds/gpgkey -O - | sudo apt-key add -`
 
-curl -L https://code.headmelted.com/installers/apt.sh | sudo bash
+`curl -L https://code.headmelted.com/installers/apt.sh | sudo bash`
 
 Если появляется черный экран:
-sudo apt-get install code-oss=1.29.0-1539702286
-sudo apt-mark hold code-oss
+`sudo apt-get install code-oss=1.29.0-1539702286`
+`sudo apt-mark hold code-oss`
 
 Вернуть обратно:
-sudo apt-mark unhold code-oss
+`sudo apt-mark unhold code-oss`
 Запуск:
-code-oss
-Arduino IDE (разработка)
+`code-oss`
+## Arduino IDE (разработка)
 Установка:
-sudo apt-get install arduino
+`sudo apt-get install arduino`
 
 Запуск:
 arduino
