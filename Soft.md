@@ -1,5 +1,24 @@
+
+**Содержание**
+- [Разработка](#%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0)
+  - [Visual Studio Code](#visual-studio-code)
+  - [Arduino IDE](#arduino-ide)
+- [Файловые менеджеры](#%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D1%8B%D0%B5-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%D1%8B)
+  - [Midnight Commander](#midnight-commander)
+  - [Double Commander](#double-commander)
+  - [Worker](#worker)
+  - [Dolphin](#dolphin)
+- [Почтовые клиенты](#%D0%BF%D0%BE%D1%87%D1%82%D0%BE%D0%B2%D1%8B%D0%B5-%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82%D1%8B)
+  - [Thunderbird](#thunderbird)
+- [Браузеры](#%D0%B1%D1%80%D0%B0%D1%83%D0%B7%D0%B5%D1%80%D1%8B)
+  - [Firefox](#firefox)
+- [FTP-клианты](#ftp-%D0%BA%D0%BB%D0%B8%D0%B0%D0%BD%D1%82%D1%8B)
+  - [Filezilla](#filezilla)
+- [Медиацентры](#%D0%BC%D0%B5%D0%B4%D0%B8%D0%B0%D1%86%D0%B5%D0%BD%D1%82%D1%80%D1%8B)
+  - [OSMC](#osmc)
+
 # Разработка
-## Visual Studio (разработка)
+## Visual Studio Code
 Установка:
 
 `wget https://packagecloud.io/headmelted/codebuilds/gpgkey -O - | sudo apt-key add -`
@@ -19,7 +38,7 @@
 Запуск:
 
 `code-oss`
-## Arduino IDE (разработка)
+## Arduino IDE
 Установка:
 
 `sudo apt-get install arduino`
@@ -28,9 +47,9 @@
 
 `arduino`
 # Файловые менеджеры
-## Midnight Commander (файловый менеджер)
-sudo apt-get install mc
-## Double Commander (файловый менеджер)
+## Midnight Commander
+`sudo apt-get install mc`
+## Double Commander
 Установка:
 
 `sudo apt-get install doublecmd-gtk`
@@ -38,11 +57,11 @@ sudo apt-get install mc
 Запуск:
 
 `Doublecmd`
-## Worker (файловый менеджер)
+## Worker
 
 `sudo apt-get install worker`
 
-## Dolphin (файловый менеджер)
+## Dolphin
 Установка:
 
 `sudo apt-get install dolphin`
@@ -50,21 +69,32 @@ sudo apt-get install mc
 Запуск:
 
 `dolphin`
-## Thunderbird (почтовый клиент)
-sudo apt-get update
-sudo apt-get upgrade
-sudo apt-get install thunderbird
-Firefox (браузер)
-sudo apt-get update
-sudo apt-get upgrade
-Sudo apt-get install firefox-esr
+# Почтовые клиенты
+## Thunderbird
+Установка
 
-Filezilla (FTP-клиент)
+`sudo apt-get update`
+
+`sudo apt-get upgrade`
+
+`sudo apt-get install thunderbird`
+# Браузеры
+## Firefox
+`sudo apt-get update`
+
+`sudo apt-get upgrade`
+
+`Sudo apt-get install firefox-esr`
+# FTP-клианты
+## Filezilla
 Установка:
-Sudo apt-get install filezilla
+
+`sudo apt-get install filezilla`
 
 Запуск:
-Filezilla
-OSMC (медиацентр)
+
+`filezilla`
+# Медиацентры
+## OSMC
 Отдельный образ
 http://osmc.tv
