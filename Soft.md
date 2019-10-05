@@ -15,6 +15,9 @@
   - [Filezilla](#filezilla)
 - [Медиацентры](#%D0%BC%D0%B5%D0%B4%D0%B8%D0%B0%D1%86%D0%B5%D0%BD%D1%82%D1%80%D1%8B)
   - [OSMC](#osmc)
+- [RDP клиенты](#rdp-%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82%D1%8B)
+  - [Rdesktop](#rdesktop)
+  - [Freerdp](#freerdp)
 
 # Разработка
 ## Visual Studio Code
@@ -97,3 +100,24 @@
 ## OSMC
 Отдельный образ
 http://osmc.tv
+
+# RDP клиенты
+## Rdesktop
+Установка:
+
+`sudo apt-get install rdesktop`
+
+Запуск:
+
+`rdesktop <Hostname>`  
+`rdesktop <IPAddress>`
+
+## Freerdp
+Установка:  
+
+`sudo apt-get install freerdp`  
+
+Запуск:  
+
+`xfreerdp <Hostname>`  
+`xfreerdp <IPAddress>`
