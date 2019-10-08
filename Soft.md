@@ -1,4 +1,4 @@
-** Содержание **
+**Содержание**
 - [Разработка](#%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0)
   - [Visual Studio Code](#visual-studio-code)
   - [Arduino IDE](#arduino-ide)
@@ -18,7 +18,8 @@
 - [RDP клиенты](#rdp-%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82%D1%8B)
   - [Rdesktop](#rdesktop)
   - [Freerdp](#freerdp)
-
+- [Читалки](#Читалки)
+  - [Calibre](#calibre)
 # Разработка
 ## Visual Studio Code
 Установка:
@@ -121,3 +122,12 @@ http://osmc.tv
 
 `xfreerdp <Hostname>`  
 `xfreerdp <IPAddress>`
+# Читалки
+## Calibre
+Установка:
+
+`sudo apt-get install calibre`
+
+Запуск:
+
+`calibre`
