@@ -20,6 +20,7 @@
   - [Freerdp](#freerdp)
 - [Читалки](#Читалки)
   - [Calibre](#calibre)
+  - [FBReader](#fbreader)
 # Разработка
 ## Visual Studio Code
 Установка:
@@ -131,3 +132,7 @@ http://osmc.tv
 Запуск:
 
 `calibre`
+## FBREader
+Установка:
+
+`sudo apt-get install fbreader`
