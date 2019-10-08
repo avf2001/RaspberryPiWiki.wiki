@@ -21,6 +21,7 @@
 - [Читалки](#Читалки)
   - [Calibre](#calibre)
   - [FBReader](#fbreader)
+  - [Sigil](#sigil)
 # Разработка
 ## Visual Studio Code
 Установка:
@@ -136,3 +137,7 @@ http://osmc.tv
 Установка:
 
 `sudo apt-get install fbreader`
+## Sigil
+Установка:
+
+`sudo apt-get install sigil`
