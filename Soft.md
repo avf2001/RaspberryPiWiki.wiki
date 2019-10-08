@@ -90,6 +90,10 @@
 `sudo apt-get upgrade`
 
 `Sudo apt-get install firefox-esr`
+## Vivaldi
+Установка:
+
+`https://vivaldi.com`
 # FTP-клианты
 ## Filezilla
 Установка:
